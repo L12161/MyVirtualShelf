@@ -40,6 +40,14 @@ window.SHELF = {
 
   films: [
     {
+      title: "The Odyssey",
+      director: "Christopher Nolan",
+      year: 2026,
+      cover: "covers/the-odyssey.jpg",
+      watched: "2026-12",
+      rating: 5
+    },
+    {
       title: "Utsab",
       director: "Rituparno Ghosh",
       year: 2000,
