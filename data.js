@@ -22,6 +22,14 @@ window.SHELF = {
 
   books: [
     {
+      title: "Crime and Punishment",
+      author: "Fyodor Dostoevsky",
+      cover: "covers/crime-and-punishment.jpg",
+      finished: "2026-12",
+      rating: 5,
+      take: "Guilt."
+    },
+    {
       title: "1984",
       author: "George Orwell",
       finished: "2025-10",
@@ -42,6 +50,5 @@ window.SHELF = {
     }
   ],
 
-  videos: [
-  ]
+  videos: []
 };
