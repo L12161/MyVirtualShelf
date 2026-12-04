@@ -41,6 +41,13 @@ window.SHELF = {
   films: [
     {
       title: "The Odyssey",
+      year: 2026,
+      cover: "covers/the-odyssey-2.jpg",
+      watched: "2026-12",
+      rating: 5
+    },
+    {
+      title: "The Odyssey",
       director: "Christopher Nolan",
       year: 2026,
       cover: "covers/the-odyssey.jpg",
