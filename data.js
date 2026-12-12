@@ -40,6 +40,14 @@ window.SHELF = {
 
   films: [
     {
+      title: "Scarface",
+      director: "Brian De Palma",
+      year: 1983,
+      cover: "covers/scarface.jpg",
+      watched: "2026-12",
+      rating: 4
+    },
+    {
       title: "The Odyssey",
       year: 2026,
       cover: "covers/the-odyssey-2.jpg",
